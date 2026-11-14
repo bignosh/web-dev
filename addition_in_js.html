@@ -1,0 +1,64 @@
+<html>
+    <head>
+        <style>
+            #myH{
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 50px;
+                text-align: center;
+            }
+            body{
+                background-color: rgb(221, 180, 213);
+
+            }
+            #myP{
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 20px;
+                padding: 15px;
+                text-align: center;
+            }
+            #add, #subtract, #multiply, #divide{
+                padding: 15px;
+            }
+            span{
+                color: rgb(6, 81, 165);
+            }
+        </style>
+
+    </head>
+    <body>
+        <h1 id="myH"></h1>
+        <p id="myP"></p>
+        <p id="add"></p>
+        <p id="subtract"></p>
+        <p id="multiply"></p>
+        <p id="divide"></p>
+
+        <script>
+            // My Heading:
+            document.getElementById("myH").innerHTML = "What are Stands?"
+            // My Paragraph:
+            document.getElementById("myP").innerHTML = "Stands are the unique power system in JoJo's Bizarre Adventure, and are described as the 'manifestation of the soul's will to live'. Stand users are all drawn to each other naturally no matter the distance, and they can range from simple abilities that help with daily tasks to invincible powers that can rival even a god."
+
+            var num1 = 5;
+            var num2 = 6;
+            var sum = num1 + num2;
+            document.getElementById("add").innerHTML = "The total sum is: " +"<span>"+ sum +"</span>";
+
+            var num1 = 5;
+            var num2 = 6;
+            var subtract = num1 - num2;
+            document.getElementById("subtract").innerHTML = "The subtraction is: " + subtract;
+
+            var num1 = 21;
+            var num2 = 1.618;
+            var multiplication = num1*num2;
+            document.getElementById("multiply").innerHTML = "The product is: " + multiplication;
+
+            var num1 = 21;
+            var num2 = 1.618;
+            var div = num1/num2;
+            document.getElementById("divide").innerHTML = "The result of division is: " + div;
+
+        </script>
+    </body>
+</html>
