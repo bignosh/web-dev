@@ -1,0 +1,47 @@
+<html>
+    <body>
+        <h3>Current Balance: £<span id="balancedisplay">0</span></h3>
+        <input type="number" id="amountinput" placeholder="enter amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+        <script>
+            let amount = 0
+
+            function getInputamount() {
+                const rawValue = document.getElementById('amountinput').value;
+                const value = parseInt(rawValue, 10);
+                return isNaN(value) || value <= 0? null : value;
+            }
+
+            function updateDisplay() {
+                document.getElementById('balancedisplay').textContent = amount;
+                document.getElementById('amountinput').value = "";
+
+            }
+
+            function deposit() {
+                const value = getInputamount();
+                if (value === null) {
+                    alert('please enter a valid number');
+                    return;
+                }
+                amount += value;
+                updateDisplay();
+            }
+
+            function withdraw() {
+                const value = getInputamount();
+                if (value === null) {
+                    alert('withdraw a valid amount of money')
+                    return;
+                }
+                if (value > amount) {
+                alert('insufficient funds');
+                return;
+                }
+                amount -= value;
+                updateDisplay();
+            }
+        </script>
+    </body>
+</html>

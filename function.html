@@ -1,0 +1,35 @@
+<hmtl>
+    <body>
+        <button type="button" onclick="add()">addition</button>
+        <p id="demo"></p>
+        
+        <button type="button" onclick="subtract()">subtraction</button>
+        <p id="demo1"></p>
+        
+        <button type="button" onclick="multiply()">multiplication</button>
+        <p id="demo2"></p>
+        
+        <button type="button" onclick="divide()">division</button>
+        <p id="demo3"></p>
+        
+        <script>
+            var b = 5
+            function add() {
+                var a = 4;
+                document.getElementById('demo').innerHTML = b + a;
+            }
+            function subtract() {
+                var a = 4;
+                document.getElementById('demo1').innerHTML = b - a;
+            }
+            function multiply() {
+                var a = 4;
+                document.getElementById('demo2').innerHTML = b * a;
+            }
+            function divide() {
+                var a = 4;
+                document.getElementById('demo3').innerHTML = b / a;
+            }
+        </script>
+    </body>
+</hmtl>
