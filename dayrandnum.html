@@ -1,0 +1,35 @@
+<html>
+    <body>
+        <p id="demo"></p>
+        <script>
+            var counter = (new Date().getDay());
+            var i;
+            for (i=0; i<counter; i++) {
+                document.write(Math.random());
+            }
+            switch (counter) {
+                case 0:
+                    day="Today is Sunday";
+                    break;
+                case 1:
+                    day="Today is Monday";
+                    break;
+                case 2:
+                    day="Today is Tuesday";
+                    break;
+                case 3:
+                    day="Today is Wednesday";
+                    break;
+                case 4:
+                    day="Today is Thursday";
+                    break;
+                case 5:
+                    day="Today is Friday";
+                    break;
+                case 6:
+                    day="Today is Saturday";
+            }
+            document.getElementById("demo").innerHTML = day
+        </script>
+    </body>
+</html>
